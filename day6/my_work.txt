@@ -1,0 +1,8 @@
+either 180deg rotate or vertical flip
+
+vertical flip (x stays the same, y becomes len(y) - y - 1) where len(y) = 41
+transform applied to 1 -> (27, 36) becomes (27, 4) and then we add (20, 26) (heh funny) to our coords.
+
+makes 2 (9, 7) become (9, 33) + 20, 26 -> (29, 59) (check)
+
+makes 2026 (19, 26) become (19, 14) + 20, 26 -> (39, 40)
